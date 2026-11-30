@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**vinitTiwari17/vinitTiwari17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Vinit Tiwari</h1>
+<h3 align="center">Frontend Developer | React.js | Full Stack Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  I'm a Computer Science graduate interested in building web applications and learning new technologies.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science
+- 💻 Interested in Frontend and Full Stack Development
+- 🌱 Working with React.js, JavaScript and the MERN stack
+- 🚀 Always learning and building projects
+- 📍 India
+
+### 🛠️ Technologies & Tools
+
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Tools:** Git, GitHub
+
+### 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/vinittiwari1/
+- Email: Vinittiwari4596@gmail.com
+
