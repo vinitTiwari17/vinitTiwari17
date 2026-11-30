@@ -27,4 +27,8 @@
 
 - LinkedIn: https://www.linkedin.com/in/vinittiwari1/
 - Email: Vinittiwari4596@gmail.com
+### 🛠️ Tech Stack
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
+</p>
