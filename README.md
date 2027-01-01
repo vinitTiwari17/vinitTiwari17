@@ -2,7 +2,7 @@
 
 **Frontend Developer | React & TypeScript**
 
-I build web apps and I'm looking for my first frontend or full stack role.
+Frontend developer skilled in React and TypeScript, building responsive web applications with Node.js and MongoDB backends. Currently seeking a frontend or full stack role.
 
 🌐 **Portfolio:** https://vinittiwari17.vercel.app
 
