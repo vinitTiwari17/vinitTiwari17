@@ -1,48 +1,30 @@
+# Hi, I'm Vinit Tiwari 👋
 
-<h1 align="center">Hi 👋, I'm Vinit Tiwari</h1>
-<h3 align="center">Frontend Developer | React.js | Full Stack Developer</h3>
+**Frontend Developer | React & TypeScript**
 
-<p align="center">
-  I'm a Computer Science graduate interested in building web applications and learning new technologies.
-</p>
+I build web apps and I'm looking for my first frontend or full stack role.
 
----
+🌐 **Portfolio:** https://vinittiwari17.vercel.app
 
-### 👨‍💻 About Me
+## Projects
 
-- 🎓 B.Tech in Computer Science
-- 💻 Interested in Frontend and Full Stack Development
-- 🌱 Working with React.js, JavaScript and the MERN stack
-- 🚀 Always learning and building projects
-- 📍 India
+| Project | About | Links |
+|---|---|---|
+| **BugTrail** | Error tracker with a dashboard | [Live](https://bugtrail-xi.vercel.app) · [Code](https://github.com/vinitTiwari17/Bugtrail) |
+| **KindLink** | Community platform | [Live](https://kindlink-eta.vercel.app) · [Code](https://github.com/vinitTiwari17/kindlink) |
+| **EasyReserve** | Reservation app | [Live](https://easyreserve-ashen.vercel.app) · [Code](https://github.com/vinitTiwari17/easyreserve) |
 
-### 🛠️ Technologies & Tools
+## Tech stack
 
-- **Frontend:** HTML, CSS, JavaScript, React.js
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Tools:** Git, GitHub
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs, JWT
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code
 
-### 📫 Connect with Me
+## Currently
 
-- LinkedIn: https://www.linkedin.com/in/vinittiwari1/
-- Email: Vinittiwari4596@gmail.com
-### 🛠️ Tech Stack
+Improving BugTrail and practising JavaScript.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
-</p>
-### 📊 GitHub Stats
+## Contact
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vinitTiwari17&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinitTiwari17&layout=compact&theme=tokyonight" />
-</p>
-### 👀 Profile Views
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=vinitTiwari17&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/vinittiwari1) · [Email](mailto:vinittiwari4596@gmail.com)
